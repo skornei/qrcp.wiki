@@ -1,1 +1,1 @@
-Getting started
+[Getting started](https://github.com/skornei/qrcp/wiki/Getting-started)
